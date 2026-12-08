@@ -1,0 +1,104 @@
+/* ==========================================================================
+   AROMA ROYALE — Luxury Design System Variables
+   Palette: Espresso Brown, Dark Chocolate, Warm Gold, Cream
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --bg-primary: #241711;
+  --bg-primary-deep: #1a100c;
+  --bg-secondary: #38251c;
+  --bg-elevated: #422c21;
+  --bg-surface: #2d1d16;
+  --bg-glass: rgba(36, 23, 17, 0.86);
+  --bg-card-hover: #3e2920;
+
+  /* Accent & Light Tones */
+  --accent-gold: #c49a62;
+  --accent-gold-light: #d7b482;
+  --accent-gold-dark: #a67d47;
+  --accent-gold-soft: rgba(196, 154, 98, 0.14);
+  --accent-gold-border: rgba(196, 154, 98, 0.28);
+
+  --cream: #f5efe5;
+  --cream-soft: rgba(245, 239, 229, 0.85);
+  --white: #ffffff;
+  --text-muted: #b9a99b;
+  --text-subtle: #8f7f72;
+
+  /* Semantic Status Colors (Harmonized with Espresso & Gold) */
+  --status-success: #5fa876;
+  --status-success-bg: rgba(95, 168, 118, 0.14);
+  --status-warning: #d9a34a;
+  --status-warning-bg: rgba(217, 163, 74, 0.15);
+  --status-danger: #d46a6a;
+  --status-danger-bg: rgba(212, 106, 106, 0.15);
+  --status-info: #6b9ec4;
+  --status-info-bg: rgba(107, 158, 196, 0.15);
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(245, 239, 229, 0.09);
+  --border-medium: rgba(245, 239, 229, 0.16);
+  --border-gold: rgba(196, 154, 98, 0.35);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.35rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.35rem;
+  --text-4xl: 3.25rem;
+  --text-hero: clamp(2.65rem, 6vw, 4.75rem);
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.22);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.45);
+  --shadow-gold: 0 8px 26px rgba(196, 154, 98, 0.22);
+
+  /* Transitions */
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-luxury);
+  --transition-base: 300ms var(--ease-luxury);
+  --transition-slow: 520ms var(--ease-luxury);
+
+  /* Layout */
+  --container-max: 1280px;
+  --header-height: 82px;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 40;
+  --z-header: 100;
+  --z-drawer-backdrop: 180;
+  --z-drawer: 200;
+  --z-modal: 250;
+  --z-toast: 300;
+}
